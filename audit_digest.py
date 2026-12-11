@@ -81,26 +81,44 @@ for m in re.finditer(r'<span class="k">(.*?)</span><span class="v[^"]*">(.*?)</s
                     "note": _unesc(m.group(4))}
 
 # ------------------------------------------------------- digest source values
+# Money figures carry an explicit sign. These patterns used to say "-?", which matched outflows
+# only: the first evening ETF flows turned positive (+$809.1M) the whole audit died on
+# AttributeError instead of reporting a mismatch. grab() also turns a reworded digest into a
+# readable "field missing" instead of a traceback - a gate has to explain itself.
+def grab(label, pattern, group=1):
+    m = re.search(pattern, raw)
+    if not m:
+        print(f"FAIL  digest field missing: {label}")
+        print(f"      pattern: {pattern}")
+        print(f"      hint: the digest was reworded, or the upstream block did not run")
+        raise SystemExit(1)
+    return m.group(group)
+
+
+_M = r"[-+]?\$[\d,\.]+M"
+_B = r"[-+]?\$[\d,\.]+B"
+
 d = {
-    "spot": re.search(r"spot \$([\d,]+) \(Coinbase\)", raw).group(1),
-    "etf5": re.search(r"5d (-?\$[\d,\.]+M)\s+10d", raw).group(1),
-    "etf30": re.search(r"30d (-?\$[\d,\.]+M)\s*\n", raw).group(1),
-    "prem_live": re.search(r"live ([+-][\d\.]+)%", raw).group(1),
-    "prem_avg": re.search(r"30d avg ([+-][\d\.]+)%", raw).group(1),
-    "streak": re.search(r"negative streak (\d+)d", raw).group(1),
-    "stbl": re.search(r"combined \$([\d\.]+B)", raw).group(1),
-    "stbl30": re.search(r"combined \$[\d\.]+B\s+7d (-?\$[\d\.]+B)\s+30d (-?\$[\d\.]+B)", raw).group(2),
-    "rsi14": re.search(r"RSI\(14\) ([\d\.]+)", raw).group(1),
-    "rsi_pct": re.search(r"RSI14 1y percentile (\d+)%", raw).group(1),
-    "fund_ann": re.search(r"30d avg [+-][\d\.]+% /8h\s*->\s*([+-][\d\.]+)% annualised", raw).group(1),
-    "oi": re.search(r"OI \$([\d\.]+)bn", raw).group(1),
-    "oi_1d": re.search(r"OI \$[\d\.]+bn \(1d ([+-][\d\.]+)", raw).group(1),
-    "ls": re.search(r"all-acct L/S ([\d\.]+)", raw).group(1),
-    "ls_pct": re.search(r"all-acct L/S [\d\.]+ \([^)]*pctile (\d+)%\)", raw).group(1),
-    "ls_med": re.search(r"median ([\d\.]+), crowd lines", raw).group(1),
-    "ls_c15": re.search(r"crowd lines ([\d\.]+)/", raw).group(1),
-    "ls_c85": re.search(r"crowd lines [\d\.]+/([\d\.]+)", raw).group(1),
-    "fng": re.search(r"now (\d+) \(", raw).group(1),
+    "spot": grab("spot price", r"spot \$([\d,]+) \(Coinbase\)"),
+    "etf5": grab("ETF 5d", rf"5d ({_M})\s+10d"),
+    "etf30": grab("ETF 30d", rf"30d ({_M})\s*\n"),
+    "prem_live": grab("US premium live", r"live ([+-][\d\.]+)%"),
+    "prem_avg": grab("US premium 30d avg", r"30d avg ([+-][\d\.]+)%"),
+    "streak": grab("premium negative streak", r"negative streak (\d+)d"),
+    "stbl": grab("stablecoin level", r"combined \$([\d\.]+B)"),
+    "stbl30": grab("stablecoin 30d", rf"combined \$[\d\.]+B\s+7d {_B}\s+30d ({_B})"),
+    "rsi14": grab("RSI14", r"RSI\(14\) ([\d\.]+)"),
+    "rsi_pct": grab("RSI14 percentile", r"RSI14 1y percentile (\d+)%"),
+    "fund_ann": grab("funding annualised",
+                     r"30d avg [+-][\d\.]+% /8h\s*->\s*([+-][\d\.]+)% annualised"),
+    "oi": grab("open interest", r"OI \$([\d\.]+)bn"),
+    "oi_1d": grab("OI 1d change", r"OI \$[\d\.]+bn \(1d ([+-][\d\.]+)"),
+    "ls": grab("all-account L/S", r"all-acct L/S ([\d\.]+)"),
+    "ls_pct": grab("L/S percentile", r"all-acct L/S [\d\.]+ \([^)]*pctile (\d+)%\)"),
+    "ls_med": grab("L/S median", r"median ([\d\.]+), crowd lines"),
+    "ls_c15": grab("L/S crowd low", r"crowd lines ([\d\.]+)/"),
+    "ls_c85": grab("L/S crowd high", r"crowd lines [\d\.]+/([\d\.]+)"),
+    "fng": grab("Fear & Greed", r"now (\d+) \("),
 }
 
 print(f"parsed {len(tiles)} tiles, {len(cards) if 'cards' in dir() else 0} cards")

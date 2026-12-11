@@ -719,9 +719,9 @@ def kpi_tiles(raw):
     t = []
 
     # --- row 1: flow -------------------------------------------------------
-    e30 = _grab(r"30d (-?\$[\d,\.]+M)", raw)
+    e30 = _grab(r"30d ([-+]?\$[\d,\.]+M)", raw)
     if e30:
-        e5 = _grab(r"5d (-?\$[\d,\.]+M)", raw, 1, "n/a")
+        e5 = _grab(r"5d ([-+]?\$[\d,\.]+M)", raw, 1, "n/a")
         t.append(tile("ETF flows", e30, f"5d {e5}", "US spot ETFs, 30-day net",
                       "neg" if e30.startswith("-") else "pos"))
 
