@@ -1,5 +1,5 @@
-BTC daily read  |  2026-12-14 13:01 UTC
-spot $46,801 (Coinbase)   $46,835 (Binance)   USDT/USD 0.99923
+BTC daily read  |  2026-12-15 00:30 UTC
+spot $45,713 (Coinbase)   $45,764 (Binance)   USDT/USD 0.99919
 blocks use settled DAILY closes unless a line says 'live'
 VERDICT: US bid ABSENT - premium negative, 30d mean at lows
 
@@ -8,37 +8,37 @@ VERDICT: US bid ABSENT - premium negative, 30d mean at lows
    ETF net flows, Coinbase premium, stablecoins, venue taker flow.
    Read this first. If flow is bearish, everything below is a bounce to sell.
 ======================================================================
-[1] US spot BTC ETF net flow - institutional demand - T+1, data today (2026-12-14)
+[1] US spot BTC ETF net flow - institutional demand - T+1, data 1d old (2026-12-14)
     latest published 2026-12-11 -$197.2M   prev -$41.2M
     2026-12-14 not published yet - T+1, so the newest flow is yesterday's
     5d -$238.4M   10d +$570.7M   30d -$4,661.2M
     -> [bear] ETF money still leaving: -$4,661.2M over 30d. Current run: 2d of outflows.
 
-[2] Coinbase Premium Index - US vs global bid - live, data just now (2026-12-14 13:01 UTC)
-    live -0.072% (tick 2026-12-14 13:01 UTC)   last close -0.069% (2026-12-13 close, prev -0.040%)
-    30d avg -0.113%   negative streak 4d   1y low -0.271%
-    -> [bear] US still discounting to global for 4 straight days: US bid is the missing buyer.
+[2] Coinbase Premium Index - US vs global bid - live, data just now (2026-12-15 00:30 UTC)
+    live -0.112% (tick 2026-12-15 00:30 UTC)   last close -0.082% (2026-12-14 close, prev -0.069%)
+    30d avg -0.114%   negative streak 5d   1y low -0.271%
+    -> [bear] US still discounting to global for 5 straight days: US bid is the missing buyer.
 
-[3] Coinbase Premium net of Tether - 30d mean (regime) - daily, data 1d old (2026-12-13)
-    as of 2026-12-13 close (settled daily bars)
-    -0.002%  (prev -0.002%)   1y percentile 18%   streak 58d
-    -> [bear] -0.002% 30d mean, 18th percentile of the past year and negative 58 days straight: US buyers have paid below global price for weeks, so the marginal bid is still missing
+[3] Coinbase Premium net of Tether - 30d mean (regime) - daily, data 1d old (2026-12-14)
+    as of 2026-12-14 close (settled daily bars)
+    -0.002%  (prev -0.002%)   1y percentile 15%   streak 59d
+    -> [bear] -0.002% 30d mean, 15th percentile of the past year and negative 59 days straight: US buyers have paid below global price for weeks, so the marginal bid is still missing
 
-[4] Stablecoin supply - is money coming back into crypto? - daily, data today (2026-12-14)
-    USDT $172.3B   1d -$0.01B   7d +$0.41B   30d -$2.97B
+[4] Stablecoin supply - is money coming back into crypto? - daily, data 1d old (2026-12-14)
+    USDT $172.3B   1d -$0.03B   7d +$0.40B   30d -$2.99B
     USDC $69.7B   1d -$0.07B   7d +$0.86B   30d +$0.45B
-    USDT+USDC combined $242.0B   7d +$1.27B   30d -$2.52B
-    -> [warn] $242.0B total, -$2.52B over 30d but +$1.27B over 7d: redemptions are easing, though the month is still net negative.
+    USDT+USDC combined $241.9B   7d +$1.26B   30d -$2.53B
+    -> [warn] $241.9B total, -$2.53B over 30d but +$1.26B over 7d: redemptions are easing, though the month is still net negative.
 
-[5] Spot taker flow by venue - net aggressive buying - 1d settled + live tape, data 1d old (2026-12-13)
-    settled taker split as of 2026-12-13 close; Coinbase side is a live tape snapshot
-    Binance   1d -109 BTC   7d -7,820 BTC (-4.6% of vol, 15th pct of 994 windows)   30d -17,532 BTC
-    Bin perp  1d +437 BTC   7d +33,043 BTC (+1.6% of vol, 92th pct of 24 windows)   30d -94,145 BTC
-    OKX       1d +257 BTC   7d -2,430 BTC (-2.8% of vol, 2th pct of 174 windows)   30d -1,234 BTC
-    Coinbase  live +4.8 BTC (tape snapshot ~2 min; no published history)
-    Bybit     live -0.4 BTC (tape snapshot 60 trades; no published history)
-    -> [bear] 7d net Binance -7,820 BTC (-4.6% of volume) and OKX -2,430 BTC (-2.8%): both books are net selling, so this is broad spot pressure rather than one venue.
-    Binance PERP CVD 5d -7,085 BTC | 30d -19,781 BTC
+[5] Spot taker flow by venue - net aggressive buying - 1d settled + live tape, data 1d old (2026-12-14)
+    settled taker split as of 2026-12-14 close; Coinbase side is a live tape snapshot
+    Binance   1d +189 BTC   7d -5,355 BTC (-3.4% of vol, 29th pct of 994 windows)   30d -12,910 BTC
+    Bin perp  1d -7,804 BTC   7d +16,498 BTC (+0.9% of vol, 88th pct of 24 windows)   30d -89,311 BTC
+    OKX       1d +222 BTC   7d -2,683 BTC (-3.9% of vol, 1th pct of 174 windows)   30d -1,339 BTC
+    Coinbase  live -3.9 BTC (tape snapshot ~2 min; no published history)
+    Bybit     live -0.3 BTC (tape snapshot 60 trades; no published history)
+    -> [bear] 7d net Binance -5,355 BTC (-3.4% of volume) and OKX -2,683 BTC (-3.9%): both books are net selling, so this is broad spot pressure rather than one venue.
+    Binance PERP CVD 5d -4,677 BTC | 30d -15,882 BTC
 
 ======================================================================
 2. POSITIONING & SENTIMENT - who is leveraged, and how they feel
@@ -46,68 +46,68 @@ VERDICT: US bid ABSENT - premium negative, 30d mean at lows
    Contrarian throughout: crowded longs = squeeze fuel DOWN; crowd panic = bounce fuel UP.
    [9] Bitfinex margin longs: where the leveraged bid actually sits, one aggregate book.
 ======================================================================
-[6] Positioning - Binance futures long/short crowding (CONTRARIAN) - daily, data 13h old (2026-12-14 00:00 UTC)
-    as of 2026-12-14 00:00 UTC (daily bucket, Binance)
-    all-acct L/S 2.13 (30d 1.47-4.21, median 2.78, crowd lines 2.11/3.37, pctile 20%) | top acct 2.38 (median 3.18, pctile 10%) | top pos 1.66 (median 1.82, pctile 20%)
-    taker buy/sell 1.01 (prev 1.02) | OI $4.95bn (1d -0.10, 30d 4.94-6.32)
-    -> [flat] crowd mid-range (all-acct pctile 20): no crowding extreme; OI draining = deleveraging/liquidation, not new shorts.
+[6] Positioning - Binance futures long/short crowding (CONTRARIAN) - daily, data just now (2026-12-15 00:00 UTC)
+    as of 2026-12-15 00:00 UTC (daily bucket, Binance)
+    all-acct L/S 2.58 (30d 1.47-4.21, median 2.77, crowd lines 2.11/3.37, pctile 43%) | top acct 2.97 (median 3.17, pctile 37%) | top pos 1.91 (median 1.85, pctile 63%)
+    taker buy/sell 0.94 (prev 1.01) | OI $4.86bn (1d -0.09, 30d 4.86-6.32)
+    -> [flat] crowd mid-range (all-acct pctile 43): no crowding extreme; top traders ADDING longs (1.66->1.91); OI draining = deleveraging/liquidation, not new shorts.
 
-[7] Derivatives cost - funding rate & perp basis - live, data just now (2026-12-14 13:02 UTC)
-    funding now +0.0059% /8h  ->  +6.5% annualised   (tick 2026-12-14 13:02 UTC)
-    30d avg +0.0030% /8h  ->  +3.2% annualised   (positive in 78% of periods)
-    perp basis -0.050%  (mark 46,792 vs index 46,815)
-    perp 24h vol $8.3bn   last 24h -2.05%
-    -> [bear] longs pay shorts: +6.5% a year at the current rate, +3.2% averaged over 30d, positive in 78% of the last 90 funding windows - holding a long costs money, so leveraged longs are the crowded side and dips force them out.
+[7] Derivatives cost - funding rate & perp basis - live, data just now (2026-12-15 00:30 UTC)
+    funding now +0.0027% /8h  ->  +3.0% annualised   (tick 2026-12-15 00:30 UTC)
+    30d avg +0.0029% /8h  ->  +3.2% annualised   (positive in 78% of periods)
+    perp basis -0.039%  (mark 45,762 vs index 45,780)
+    perp 24h vol $11.5bn   last 24h -4.39%
+    -> [bear] longs pay shorts: +3.0% a year at the current rate, +3.2% averaged over 30d, positive in 78% of the last 90 funding windows - holding a long costs money, so leveraged longs are the crowded side and dips force them out.
 
-[8] Sentiment - Fear & Greed index - daily, data 13h old (2026-12-14 00:00 UTC)
-    now 6 (Extreme Fear)   as of 2026-12-14 00:00 UTC   yesterday 7   30d range 5-19
-    30d avg 10   (current = 20th percentile of the 30d window)
-    -> [warn] EXTREME FEAR (pctile 20): crowd capitulating - contrarian-bullish for a BOUNCE, which is a warning against shorting into it, not a buy signal.
+[8] Sentiment - Fear & Greed index - daily, data just now (2026-12-15 00:00 UTC)
+    now 5 (Extreme Fear)   as of 2026-12-15 00:00 UTC   yesterday 6   30d range 5-19
+    30d avg 10   (current = 13th percentile of the 30d window)
+    -> [warn] EXTREME FEAR (pctile 13): crowd capitulating - contrarian-bullish for a BOUNCE, which is a warning against shorting into it, not a buy signal.
 
-[9] Bitfinex margin longs - the price the leveraged bid is paying - hourly, data just now (2026-12-14 13:00 UTC)
+[9] Bitfinex margin longs - the price the leveraged bid is paying - hourly, data just now (2026-12-15 00:00 UTC)
     ONE LINE: borrowed dollars long BTC on Bitfinex - must be repaid, so it sells rallies and
     gets liquidated on dips. Rising = someone bets on higher prices with leverage.
-    as of 2026-12-14 13:00 UTC (newest hourly point on the exchange)
-    size 93,420 BTC of borrowed longs (record in 417 days; low 61,181)  |  premium +0.099% vs Binance
-    average price the opened leverage paid: 7d $48,115 | 30d $51,557 | 90d $62,869
-    Bitfinex 46,865 -> 7d adds -2.6% | 30d -9.1% | 90d -25.5%
+    as of 2026-12-15 00:00 UTC (newest hourly point on the exchange)
+    size 93,365 BTC of borrowed longs (record in 417 days; low 61,310)  |  premium +0.054% vs Binance
+    average price the opened leverage paid: 7d $48,037 | 30d $51,456 | 90d $62,811
+    Bitfinex 45,713 -> 7d adds -4.8% | 30d -11.2% | 90d -27.2%
     LEVERAGE, NOT SPOT: borrowed to buy BTC, counted in BTC. It says nothing about coins
     bought outright - the exchange never shows who borrowed, only the total owed.
-    7d  opened 681 BTC  |  closed 1,152 BTC at $49,436  |  net -471 BTC of borrowed exposure, up on 4 of 7 days
-    30d opened 6,732 BTC  |  closed 4,436 BTC at $57,177  |  net +2,296, up on 17 of 30 days
-    newest day +36 BTC - added: they are borrowing more
-    BID $48,115 - the line they defend; a break there starts the selling.
-    OVERHEAD $51,557 - the average 30-day buyer is -9.1% under water, so
+    7d  opened 691 BTC  |  closed 1,223 BTC at $49,260  |  net -532 BTC of borrowed exposure, up on 3 of 7 days
+    30d opened 6,737 BTC  |  closed 4,329 BTC at $56,637  |  net +2,409, up on 16 of 30 days
+    newest day +22 BTC - added: they are borrowing more
+    BID $48,037 - the line they defend; a break there starts the selling.
+    OVERHEAD $51,456 - the average 30-day buyer is -11.2% under water, so
     every rally meets their break-even orders first.
     HISTORY: 8 earlier surges this size -> 30d later best +1.8%, worst -20.4%
-    (a random hour: +5.9% / -7.1%). 62% saw a 10% drop vs 38% normally;
+    (a random hour: +5.8% / -7.0%). 62% saw a 10% drop vs 39% normally;
     0% reached +10% vs 32% normally. Early, not smart.
     LIMITS: one aggregate book - no accounts, so 'whales' is an inference from the venue.
     417 days = one regime, 10 episodes = thin. Context for the flow blocks, never a trigger.
--> [warn] a real bid at $48,115, and real overhead at $51,557. Historically these surges bought small bounces and deep dips first - support to watch, not a signal to front-run; over 7 days 681 BTC of longs were opened and 1,152 closed, so the borrowed book is -471
+-> [warn] a real bid at $48,037, and real overhead at $51,456. Historically these surges bought small bounces and deep dips first - support to watch, not a signal to front-run; over 7 days 691 BTC of longs were opened and 1,223 closed, so the borrowed book is -532
 
 ======================================================================
 3. PRICE STRUCTURE - where supply sits
    Cost-basis clusters, valuation floors and MVRV. Levels to lean on, not timing triggers.
 ======================================================================
-[10] Cost basis / URPD - where supply sits - daily, data 2d old (2026-12-12)
+[10] Cost basis / URPD - where supply sits - daily, data 3d old (2026-12-12)
     top: 46K-48K 5.6% | 84K-86K 4.4% | 80K-82K 3.0% | 48K-50K 2.8% | 62K-64K 2.6% | 64K-66K 2.6%
     62-64K band: 550,778 BTC (2.62% of supply)
-    STH supply in loss 3,795,512 / profit 1,418,864 BTC (73% underwater)   (last good read 2026-12-12)
+    STH supply in loss 3,868,362 / profit 1,405,684 BTC (73% underwater)
     -> [bear] Short-term holders are largely underwater: capitulation zone; watch whether the 62-64K shelf holds.
 
-[11] Valuation floors - how far is the downside (spot $46,801) - daily, data today (2026-12-14)
-    Balanced Price $35,113 (2026-12-14)  -> spot 1.33x
-    350-week MA $52,238  -> spot 0.90x (-10%)   (3 weekly closes below it in 503 weeks tested; closest ever 0.829x on 2026-12-06)
-    AVWAP since 2015-07-20 $30,170 (thru 2026-12-13)  -> spot 1.55x
+[11] Valuation floors - how far is the downside (spot $45,713) - daily, data 1d old (2026-12-14)
+    Balanced Price $35,113 (2026-12-14)  -> spot 1.30x
+    350-week MA $52,238  -> spot 0.88x (-12%)   (3 weekly closes below it in 503 weeks tested; closest ever 0.829x on 2026-12-06)
+    AVWAP since 2015-07-20 $30,174 (thru 2026-12-14)  -> spot 1.51x
     -> [bull] Price is close to the Balanced floor - historically a generational entry zone.
 
-[12] MVRV - market value vs realised value: how cheap is this, really - daily, data 1d old (2026-12-13)
+[12] MVRV - market value vs realised value: how cheap is this, really - daily, data 2d old (2026-12-13)
     ONE LINE: market value / realised value - price vs the average price every coin last moved
     at. 1.00 means price exactly equals what holders paid on average - so the average holder is
     break-even. Above 1.00 they are that % in profit; below 1.00 they are under water.
-    MVRV 0.919 live (0.934 settled 2026-12-13) | realised $50,935 -> 1.00 is +8.8% away
-    MVRV 1.20 line = $61,122 (spot -23.4%); 1.00 line = $50,935
+    MVRV 0.897 live (0.934 settled 2026-12-13) | realised $50,935 -> 1.00 is +11.4% away
+    MVRV 1.20 line = $61,122 (spot -25.2%); 1.00 line = $50,935
     cycle floors, our own 5,962-day series: 2011 0.386 | 2015 0.563 | 2019 0.690 | 2022 0.754
     this cycle's low 0.829 (2026-12-05) - has not gone below 1.00
     FLOOR PRICE: increments shrink (+0.177, +0.127, +0.063) -> 0.785 = $40,007
@@ -115,13 +115,13 @@ VERDICT: US bid ABSENT - premium negative, 30d mean at lows
     Realised price falls in capitulation, so the dollar floor drifts down with the multiple held.
     CLOCK: low came 26-149 days AFTER the first sub-1.00 print (40 / 102 / 26 / 149), then stayed
     below 1 for 7-16 months. The cross starts it - it is not the bottom.
--> [warn] MVRV 0.92 is below 1.00 - the average holder is under water. The clock has started; historically the low lands 26-149 days later, not today
+-> [warn] MVRV 0.90 is below 1.00 - the average holder is under water. The clock has started; historically the low lands 26-149 days later, not today
 
-[13] Holder cost basis - what long-term and recent buyers actually paid - provider lag ~7d, data 7d old (2026-12-07)
+[13] Holder cost basis - what long-term and recent buyers actually paid - provider lag ~7d, data 8d old (2026-12-07)
     ONE LINE: average price paid by age group, split at 155 days - LTH (last moved >155d ago)
     is the patient base, STH (moved within 155d) is the recent crowd.
-    LTH cost $47,599 (2026-12-07, provider lags ~7d) -> spot -2%: in profit, not selling.
-    STH cost $64,710 (2026-12-07) -> spot -28%: recent buyers underwater - that is the selling.
+    LTH cost $47,599 (2026-12-07, provider lags ~7d) -> spot -4%: in profit, not selling.
+    STH cost $64,710 (2026-12-07) -> spot -29%: recent buyers underwater - that is the selling.
     ONLY sub-LTH episode in 1,445 days: 2022-12-14..2023-01-14 (32d), -19% deep ($16,424 vs $20,232)
     then +46% in 6m, +142% in 12m. One episode: a story, not a statistic.
     (2 separate episodes in the series.)
@@ -135,25 +135,26 @@ VERDICT: US bid ABSENT - premium negative, 30d mean at lows
    [14] RSI reads force; [15] divergence reads exhaustion. They describe, they do not trigger.
    Divergence guide (what the four types mean, and the invalidators) is on the page.
 ======================================================================
-[14] RSI - momentum on DAILY candles (Wilder) - settled, data 1d old (2026-12-13)
-    RSI(6) 39.2 | RSI(14) 32.2 | RSI(24) 31.2   (RSI14 1y percentile 16%)
+[14] RSI - momentum on DAILY candles (Wilder) - settled, data 1d old (2026-12-14)
+    RSI(6) 31.4 | RSI(14) 29.6 | RSI(24) 29.6   (RSI14 1y percentile 12%)
     weekly RSI(14) 29.7   (sub-30 on only 11 weeks in 16 yrs: 2015-01, 2022-06, 2026-02, 2026-12 - a bottom marker, not a trigger)
-    same maths incl today's forming candle (live $46,801): RSI(6) 35.6 | RSI(14) 31.1  <- drifts until the close
-    -> [flat] neutral 30-70: no momentum extreme either way; fast > mid > slow = short-term momentum leading, but the bigger trend is unconfirmed.
+    same maths incl today's forming candle (live $45,713): RSI(6) 31.5 | RSI(14) 29.6  <- drifts until the close
+    -> [warn] oversold <30: capitulation zone, historically where bounces start; periods tangled = no clean momentum read.
 
-[15] Divergence - 20d price low vs RSI14 (the only RSI signal with an edge) - settled, data 11d old (2026-12-03)
+[15] Divergence - 20d price low vs RSI14 (the only RSI signal with an edge) - settled, data 12d old (2026-12-03)
     none - last 20d lows: 2026-11-18 62,982/RSI 21.8 -> 2026-12-03 52,753/RSI 18.1
-    watch (bullish): a NEW 20d CLOSE below 43,021 (last one 8d ago) - but only AFTER a bounce. The chart's wick low is 40,788, but this trigger is CLOSE-basis - a wick down and back up does not count. A straight-down close lowers RSI14 too (would print ~26.2 vs 11.5 = no divergence), so it takes a RALLY THAT FAILS, not just a drop.
-    -> [flat] no divergence: RSI14 32.2 at a 20-day price low does not clear the oversold-validated test (needs RSI above 30 at the low), so there is nothing to act on
+    watch (bullish): a NEW 20d CLOSE below 43,021 (last one 9d ago) - but only AFTER a bounce. The chart's wick low is 40,788, but this trigger is CLOSE-basis - a wick down and back up does not count. A straight-down close lowers RSI14 too (would print ~26.0 vs 11.5 = no divergence), so it takes a RALLY THAT FAILS, not just a drop.
+    -> [flat] no divergence: RSI14 29.6 at a 20-day price low does not clear the oversold-validated test (needs RSI above 30 at the low), so there is nothing to act on
 
 ======================================================================
 5. TRADING SIGNALS - what to actually do
    Only the actionable lines. One positive-EV setup exists: fade the bounce at MA200.
 ======================================================================
-[16] Short-fade watch - fade the bounce at resistance (the only positive-EV side) - settled, data 1d old (2026-12-13)
-    levels from the 2026-12-13 settled close (Taker flow, RSI and range all on daily bars)
-    MA200 69,701 | MA50 64,332 | MA10 46,896   -> spot 46,801 is -32.9% vs MA200
-    -> [flat] NOT ARMED - RSI14 32.2, needs to cross 40 (+8 pts). MA200 69,701 is +48.9% from spot
+[16] Short-fade watch - fade the bounce at resistance (the only positive-EV side) - settled, data 1d old (2026-12-14)
+    levels from the 2026-12-14 settled close (Taker flow, RSI and range all on daily bars)
+    MA200 69,562 | MA50 63,645 | MA10 46,923   -> spot 45,713 is -34.3% vs MA200
+    -> [flat] NOT ARMED - RSI14 29.6, needs to cross 40 (+10 pts). MA200 69,562 is +52.2% from spot
+    oversold now - the setup is a bounce that carries RSI14 to 40 near MA200, then rolls over. Fading at 65K is early: only 34% reach 70K first
 
 
 ======================================================================
@@ -216,4 +217,4 @@ LEGEND - what every block means
         usually fails at resistance. Over nine years it touched minus 3% before plus 5% in 64% of cases,
         but the average result is close to zero. Treat it as a small position with a fast exit.
 
-MEDIA:/root/.hermes/state/charts/btc_daily_2026-12-14.png
+MEDIA:/root/.hermes/state/charts/btc_daily_2026-12-15.png
